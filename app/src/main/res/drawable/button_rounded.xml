@@ -1,0 +1,6 @@
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Same shape as input fields -->
+    <solid android:color="#B799FF"/>
+    <corners android:radius="12dp"/>
+
+</shape>
